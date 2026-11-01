@@ -265,10 +265,10 @@
         <span>Formly</span>
       </div>
       <h1>Privacy Policy</h1>
-      <p class="subtitle">Formly is designed as a private workout tracker. Your workout data, body measurements, and workout media stay on your device by default and can be backed up to your private iCloud when you enable iCloud Backup.</p>
+      <p class="subtitle">Formly is designed as a private workout tracker. Your data stays on your device by default. Optional private iCloud backup covers workout plans, records and media, but excludes body measurements.</p>
       <div class="meta">
         <span class="pill">Effective date: July 28, 2026</span>
-        <span class="pill">Last updated: July 28, 2026</span>
+        <span class="pill">Last updated: November 1, 2026</span>
         <span class="pill">Contact: hillappsupport@gmail.com</span>
       </div>
     </header>
@@ -303,7 +303,7 @@
       <div class="notice">Core principle: Formly does not require an account, does not operate a developer server for workout data or media, and does not use advertising, tracking, or third-party analytics SDKs.</div>
 
       <h3>1. How Formly handles information</h3>
-      <p>Formly does not collect your workout records, body measurements, or media through a developer-operated server. Data processed only on your device is not collected by the developer. These data are stored locally by default and can be backed up to your private iCloud only when you enable iCloud Backup. The optional feedback form and Apple services are the limited exceptions described below and are governed by their respective privacy terms.</p>
+      <p>Formly does not collect your workout records, body measurements, or media through a developer-operated server. These data are stored and processed locally by default. If you enable Formly’s iCloud Backup, only the training preferences, plans, workout records, and media described in Section 5 can be backed up to your private iCloud. Body measurements are excluded from that backup and routine restore. Optional Apple Health synchronization, feedback, and other Apple services are described separately below.</p>
 
       <h3>2. Data stored locally on your device</h3>
       <p>To provide planning, logging, history, and workout-media features, Formly stores the following data locally:</p>
@@ -315,6 +315,7 @@
         <li>Exercise library and language preferences, progress information, and local summaries used for widgets, App Shortcuts, the Lock Screen, and Dynamic Island.</li>
       </ul>
       <p>Formly may resize, compress, or create thumbnails of workout media on your device to improve storage and display performance. Importing media does not modify the original item in your system photo library.</p>
+      <p>Formly derives award progress from your locally available workout records, body measurements, and purchase entitlements. High-resolution award artwork may be downloaded through Apple’s asset delivery services and cached on your device. Formly does not attach workout records, body measurements, or workout media to these artwork download requests. Clearing downloaded award artwork does not delete your training or body records.</p>
 
       <h3>3. Workout media and permissions</h3>
       <p>Formly requests access only when you use the related feature:</p>
@@ -327,13 +328,14 @@
       <p>You may deny or revoke these permissions in system settings. Only the related media feature will be unavailable.</p>
 
       <h3>4. Body measurements and Apple Health</h3>
-      <p>You can record body measurements manually. Apple Health synchronization is optional and stays off until you turn on the Apple Health switch and respond to Apple’s permission sheet. With the permissions you grant, Formly can read and write only weight, body fat percentage, and waist circumference. Chest, hips, upper arm, and thigh measurements remain Formly-only data.</p>
+      <p>You can record body measurements manually without granting Apple Health access. Connecting Apple Health is optional: Formly requests system authorization when you choose to continue from the connection explanation. You can choose read and write permissions separately for weight, body fat percentage, and waist circumference. Formly does not synchronize chest, hips, upper arm, or thigh measurements with Apple Health. The “Automatic sync” switch controls Formly’s sync preference; an enabled switch does not mean that you have granted every permission or that data has synchronized successfully.</p>
       <p>Health data read from HealthKit is used to show and synchronize your body-measurement history in Formly. Measurements you create or edit in Formly may be written to HealthKit, and Formly-created HealthKit samples may be updated or deleted when you change the linked Formly record. Formly does not use HealthKit data for advertising, does not send it to Tally, and does not place body measurements on workout share cards.</p>
-      <p>Turning the switch off stops future HealthKit reads and writes by Formly, but does not revoke permissions or remove data already stored in Formly, HealthKit, or iCloud. You can manage Health permissions and Health data in Apple’s Health app or system settings.</p>
+      <p>Turning the switch off stops future HealthKit reads and writes by Formly, but does not revoke permissions or remove data already stored in Formly or HealthKit. You can manage Health permissions and Health data in Apple’s Health app or system settings.</p>
 
       <h3>5. Private iCloud backup</h3>
-      <p>iCloud Backup is optional and is not enabled by Formly without your choice. When enabled and iCloud is available, Formly may back up your preferences, plans, workout records, body measurements, media, thumbnails, and media notes to your private CloudKit database so they can sync or be restored after reinstalling the app or switching devices.</p>
+      <p>iCloud Backup is optional and is not enabled by Formly without your choice. When enabled and iCloud is available, Formly may back up your preferences, plans, workout records, media, thumbnails, and media notes to your private CloudKit database so they can sync or be restored after reinstalling the app or switching devices.</p>
       <p>The private database is associated with your Apple ID, is not visible in the developer portal, and is not copied to a developer-operated server. Sync and restoration depend on your iCloud account, network connection, storage, and Apple’s services.</p>
+      <p>All seven body measurement types are excluded from Formly’s iCloud backup and routine restore, whether entered manually or read from Apple Health. Measurements stored only in Formly may be lost if you uninstall the app. Weight, body fat percentage, and waist circumference may be available through Apple Health if you previously allowed synchronization and the data remain available there. Apple’s own Health synchronization and restoration depend on your Apple settings; Formly does not guarantee recovery of local body measurements.</p>
 
       <h3>6. App Store purchases, ratings, and update checks</h3>
       <p>Formly Pro purchases are processed by Apple App Store and StoreKit. Formly uses StoreKit on your device to determine entitlement status. We do not receive or store payment credentials. Payments, refunds, renewals, and cancellations are handled by Apple.</p>
@@ -353,7 +355,8 @@
       <p>We do not sell, rent, or disclose your workout data or media for advertising, and Formly does not request App Tracking Transparency permission. Apple may process data related to App Store, StoreKit, iCloud, Apple ID, Photos, notifications, and device services under Apple’s terms and privacy policy.</p>
 
       <h3>10. Retention, deletion, and your controls</h3>
-      <p>Local data remains on your device until you delete it or uninstall Formly. You can delete individual media, workout records, body measurements, and plans in the app. Deleting a workout also deletes its associated Formly media. When iCloud Backup is enabled, Formly also submits those deletions to your private iCloud; completion may require a network connection. HealthKit samples created by other apps are not deleted by Formly.</p>
+      <p>Local records remain until you delete them or uninstall Formly. You can delete individual media items, workout records, body measurements, and plans in the app; deleting a workout record also removes its associated Formly media. When iCloud Backup is enabled, Formly submits corresponding cloud deletions only for data within the backup scope in Section 5, and synchronization may require a network connection. Body-measurement deletions are not sent to Formly’s iCloud backup. Formly does not delete HealthKit samples created by other apps.</p>
+
       <p>Uninstalling Formly removes local app data but does not necessarily remove an existing private iCloud backup. Turning off iCloud Backup stops new Formly backup activity but may not erase data already stored in iCloud. You can manage app permissions, iCloud, Apple ID, and app data in system settings. Because Formly has no developer workout server, there is no server-side Formly account for us to delete.</p>
 
       <h3>11. Data we do not access</h3>
@@ -383,7 +386,7 @@
       <div class="notice">核心原则：Formly 不需要账号，不运营用于保存训练数据或影像的开发者服务器，也不使用广告、追踪或第三方分析 SDK。</div>
 
       <h3>1. Formly 如何处理信息</h3>
-      <p>Formly 不通过开发者服务器收集你的训练记录、身体测量或影像。仅在设备本地处理的数据不会被开发者收集。这些数据默认保存在本地，只有在你主动开启 iCloud 备份后，才会备份到你的私人 iCloud。下文说明的可选意见反馈与 Apple 服务属于有限例外，并受相应服务的隐私条款约束。</p>
+      <p>Formly 不通过开发者服务器收集你的训练记录、身体测量或影像。这些数据默认在设备本地保存和处理。只有你主动开启 Formly 的 iCloud 备份后，第 5 节所列的训练偏好、计划、训练记录和影像才可能备份到你的私人 iCloud；身体测量不包含在此备份和常规恢复范围内。可选的 Apple 健康同步、意见反馈及其他 Apple 服务将在下文分别说明。</p>
 
       <h3>2. 保存在设备本地的数据</h3>
       <p>为了提供训练计划、记录、历史分析和训练影像功能，Formly 会在设备本地保存：</p>
@@ -395,6 +398,7 @@
         <li>动作库与语言偏好、进度信息，以及用于小组件、App 快捷指令、锁屏和灵动岛展示的本地摘要。</li>
       </ul>
       <p>Formly 可能在设备本地调整影像尺寸、压缩影像或生成缩略图，以改善存储与展示性能。导入影像不会修改系统相册中的原始文件。</p>
+      <p>Formly 根据本地可用的训练记录、身体测量和购买权益计算奖章进度。奖章高清素材可能通过 Apple 的素材分发服务下载并缓存在设备上；Formly 不会在这些素材下载请求中附带训练记录、身体测量或训练影像。清理已下载的奖章素材不会删除训练或身体记录。</p>
 
       <h3>3. 训练影像与权限</h3>
       <p>Formly 仅在你使用对应功能时请求权限：</p>
@@ -407,13 +411,14 @@
       <p>你可以拒绝授权，或随时在系统设置中撤销权限；仅对应的影像功能会因此不可用。</p>
 
       <h3>4. 身体测量与 Apple 健康</h3>
-      <p>你可以手动记录身体数据。Apple 健康同步是可选功能；只有你打开“Apple 健康”开关并在 Apple 权限页面作出选择后才会启用。根据你授予的权限，Formly 仅可读取和写入体重、体脂率与腰围；胸围、臀围、臂围和大腿围只保存在 Formly 中。</p>
+      <p>你无需授予 Apple 健康权限，也可以手动记录身体测量。连接 Apple 健康是可选操作：只有你在连接说明页选择继续后，Formly 才会请求系统授权。你可以分别选择体重、体脂率和腰围的读取与写入权限；Formly 不会与 Apple 健康同步胸围、臀围、臂围或大腿围。“自动同步”开关仅控制 Formly 的同步偏好；开关打开不代表你已授予全部权限，也不代表数据已经同步成功。</p>
       <p>从 HealthKit 读取的数据仅用于在 Formly 中展示和同步身体测量历史。你在 Formly 中新增或编辑的记录可能写入 HealthKit；修改或删除与 Formly 关联的记录时，Formly 创建的对应 HealthKit 样本也可能被更新或删除。Formly 不会将 HealthKit 数据用于广告，不会发送给 Tally，也不会放入训练分享卡片。</p>
-      <p>关闭 App 内开关会停止 Formly 后续读取和写入 HealthKit，但不会撤销系统授权，也不会自动删除已保存在 Formly、HealthKit 或 iCloud 中的数据。你可以在 Apple“健康”App 或系统设置中管理健康权限和数据。</p>
+      <p>关闭 App 内开关会停止 Formly 后续读取和写入 HealthKit，但不会撤销系统授权，也不会自动删除已保存在 Formly 或 HealthKit 中的数据。你可以在 Apple“健康”App 或系统设置中管理健康权限和数据。</p>
 
       <h3>5. 私人 iCloud 备份</h3>
-      <p>iCloud 备份是可选功能，Formly 不会在未经你选择的情况下开启。启用后且 iCloud 可用时，Formly 可能将训练偏好、计划、训练记录、身体测量、影像、缩略图和影像备注备份到你的私人 CloudKit 数据库，以便同步，或在重装 App、切换设备后恢复。</p>
+      <p>iCloud 备份是可选功能，Formly 不会在未经你选择的情况下开启。启用后且 iCloud 可用时，Formly 可能将训练偏好、计划、训练记录、影像、缩略图和影像备注备份到你的私人 CloudKit 数据库，以便同步，或在重装 App、切换设备后恢复。</p>
       <p>该私人数据库与你的 Apple ID 关联，不会显示在开发者后台，也不会复制到开发者运营的服务器。同步和恢复取决于你的 iCloud 账号、网络、存储空间和 Apple 服务状态。</p>
+      <p>无论是手动录入还是从 Apple 健康读取，七类身体测量均不包含在 Formly 的 iCloud 备份和常规恢复范围内。仅保存在 Formly 中的身体测量可能在卸载 App 后丢失。如果你此前允许同步，且数据仍保存在 Apple 健康中，体重、体脂率和腰围可能通过 Apple 健康重新获取。Apple 健康自身的同步和恢复取决于你的 Apple 设置；Formly 不保证能够恢复本机身体测量。</p>
 
       <h3>6. App Store 购买、评分与版本检查</h3>
       <p>Formly Pro 购买由 Apple App Store 和 StoreKit 处理。Formly 在设备上通过 StoreKit 判断权益状态。我们不会接收或保存付款凭据；付款、退款、续订和取消均由 Apple 处理。</p>
@@ -433,7 +438,8 @@
       <p>我们不会出售、出租训练数据或影像，也不会为广告目的披露这些内容。Formly 不请求 App 跟踪透明度权限。Apple 可能依据其条款和隐私政策处理与 App Store、StoreKit、iCloud、Apple ID、照片、通知和设备服务相关的数据。</p>
 
       <h3>10. 数据保留、删除与控制</h3>
-      <p>本地数据会保留至你主动删除或卸载 Formly。你可以在 App 内删除单个影像、训练记录、身体测量和训练计划；删除训练记录时，也会删除与其关联的 Formly 影像。若已开启 iCloud 备份，Formly 也会向你的私人 iCloud 提交对应删除操作，完成同步可能需要网络连接。Formly 不会删除由其他 App 创建的 HealthKit 样本。</p>
+      <p>本地记录会保留至你主动删除或卸载 Formly。你可以在 App 内删除单个影像、训练记录、身体测量和训练计划；删除训练记录时，也会删除与其关联的 Formly 影像。已开启 iCloud 备份时，Formly 仅对第 5 节备份范围内的数据提交对应云端删除操作，完成同步可能需要网络连接。身体测量删除不会发送至 Formly 的 iCloud 备份。Formly 不会删除由其他 App 创建的 HealthKit 样本。</p>
+
       <p>卸载 Formly 会删除设备本地数据，但不一定删除已有的私人 iCloud 备份。关闭 iCloud 备份会停止新的 Formly 备份活动，但可能不会清除已经存入 iCloud 的数据。你可以在系统设置中管理 App 权限、iCloud、Apple ID 和 App 数据。由于 Formly 没有开发者训练服务器，因此不存在需要我们删除的服务器端 Formly 账号。</p>
 
       <h3>11. 我们不访问的数据</h3>
@@ -463,7 +469,7 @@
       <div class="notice">핵심 원칙: Formly는 계정을 요구하지 않으며, 운동 기록·신체 측정·운동 미디어를 저장하는 개발자 서버를 운영하지 않습니다. 또한 광고, 추적 또는 제3자 분석 SDK를 사용하지 않습니다.</div>
 
       <h3>1. Formly의 정보 처리 방식</h3>
-      <p>Formly는 개발자 서버를 통해 운동 기록, 신체 측정 또는 미디어를 수집하지 않습니다. 기기에서만 처리되는 데이터는 개발자가 수집하지 않습니다. 이러한 데이터는 기본적으로 기기에 저장되며, 사용자가 iCloud 백업을 켠 경우에만 개인 iCloud에 백업될 수 있습니다. 아래에 설명된 선택적 의견 보내기와 Apple 서비스는 제한적인 예외이며, 각 서비스의 개인정보 보호 약관이 적용됩니다.</p>
+      <p>Formly는 개발자 서버를 통해 운동 기록, 신체 측정 또는 미디어를 수집하지 않습니다. 이러한 데이터는 기본적으로 기기에 저장되고 처리됩니다. Formly의 iCloud 백업을 켜면 제5항에 명시된 운동 설정, 계획, 운동 기록 및 미디어만 개인 iCloud에 백업될 수 있습니다. 신체 측정은 이 백업과 일반 복원에서 제외됩니다. 선택적인 Apple 건강 동기화, 의견 보내기 및 기타 Apple 서비스는 아래에 별도로 설명합니다.</p>
 
       <h3>2. 기기에 저장되는 데이터</h3>
       <p>운동 계획, 기록, 분석, 신체 측정 및 운동 미디어 기능을 제공하기 위해 Formly는 다음 정보를 기기에 저장합니다.</p>
@@ -475,6 +481,7 @@
         <li>운동 라이브러리와 언어 설정, 진행 정보, 위젯·App 단축어·잠금 화면·Dynamic Island에 표시하기 위한 로컬 요약 정보</li>
       </ul>
       <p>Formly는 저장 공간과 표시 성능을 개선하기 위해 기기에서 운동 미디어의 크기를 조정하거나 압축하고 썸네일을 만들 수 있습니다. 미디어를 가져와도 시스템 사진 보관함의 원본은 변경되지 않습니다.</p>
+      <p>Formly는 로컬에서 이용 가능한 운동 기록, 신체 측정 및 구매 권한을 바탕으로 메달 진행 상황을 계산합니다. 고해상도 메달 이미지는 Apple의 에셋 배포 서비스를 통해 다운로드되어 기기에 캐시될 수 있습니다. Formly는 이러한 이미지 다운로드 요청에 운동 기록, 신체 측정 또는 운동 미디어를 첨부하지 않습니다. 다운로드한 메달 이미지를 지워도 운동 또는 신체 기록은 삭제되지 않습니다.</p>
 
       <h3>3. 운동 미디어와 권한</h3>
       <p>Formly는 관련 기능을 사용할 때만 다음 권한을 요청합니다.</p>
@@ -487,13 +494,14 @@
       <p>권한을 거부하거나 시스템 설정에서 언제든지 철회할 수 있으며, 이 경우 해당 미디어 기능만 사용할 수 없습니다.</p>
 
       <h3>4. 신체 측정과 Apple 건강</h3>
-      <p>신체 측정은 직접 기록할 수 있습니다. Apple 건강 동기화는 선택 사항이며, “Apple 건강” 스위치를 켜고 Apple 권한 화면에서 허용 범위를 선택하기 전에는 작동하지 않습니다. 허용한 권한에 따라 Formly는 체중, 체지방률 및 허리둘레만 읽고 쓸 수 있습니다. 가슴둘레, 엉덩이둘레, 상완둘레 및 허벅지둘레는 Formly에만 저장됩니다.</p>
+      <p>Apple 건강 접근을 허용하지 않아도 신체 측정값을 수동으로 기록할 수 있습니다. Apple 건강 연결은 선택 사항이며, 연결 안내 화면에서 계속하기를 선택할 때만 Formly가 시스템 권한을 요청합니다. 체중, 체지방률, 허리둘레에 대한 읽기 및 쓰기 권한을 각각 선택할 수 있습니다. 가슴둘레, 엉덩이둘레, 상완둘레, 허벅지둘레는 Apple 건강과 동기화하지 않습니다. “자동 동기화” 스위치는 Formly의 동기화 설정만 제어합니다. 스위치가 켜져 있어도 모든 권한이 허용되었거나 데이터가 성공적으로 동기화되었다는 뜻은 아닙니다.</p>
       <p>HealthKit에서 읽은 건강 데이터는 Formly의 신체 측정 기록을 표시하고 동기화하는 데만 사용됩니다. Formly에서 추가하거나 수정한 측정값은 HealthKit에 기록될 수 있으며, 연결된 Formly 기록을 변경하거나 삭제하면 Formly가 만든 HealthKit 샘플도 업데이트되거나 삭제될 수 있습니다. Formly는 HealthKit 데이터를 광고에 사용하거나 Tally로 전송하지 않으며, 운동 공유 카드에도 포함하지 않습니다.</p>
-      <p>앱의 스위치를 끄면 이후 Formly의 HealthKit 읽기와 쓰기가 중단되지만, 시스템 권한이 철회되거나 Formly·HealthKit·iCloud에 이미 저장된 데이터가 자동으로 삭제되지는 않습니다. Apple 건강 앱 또는 시스템 설정에서 건강 권한과 데이터를 관리할 수 있습니다.</p>
+      <p>앱의 스위치를 끄면 이후 Formly의 HealthKit 읽기와 쓰기가 중단되지만, 시스템 권한이 철회되거나 Formly·HealthKit에 이미 저장된 데이터가 자동으로 삭제되지는 않습니다. Apple 건강 앱 또는 시스템 설정에서 건강 권한과 데이터를 관리할 수 있습니다.</p>
 
       <h3>5. 개인 iCloud 백업</h3>
-      <p>iCloud 백업은 선택 사항이며 Formly가 사용자 동의 없이 켜지 않습니다. 사용자가 백업을 켜고 iCloud를 사용할 수 있는 경우, Formly는 환경설정, 운동 계획, 운동 기록, 신체 측정, 미디어, 썸네일 및 미디어 메모를 개인 CloudKit 데이터베이스에 백업하여 기기 간 동기화하거나 앱 재설치 후 복원할 수 있습니다.</p>
+      <p>iCloud 백업은 선택 사항이며 Formly가 사용자 동의 없이 켜지 않습니다. 사용자가 백업을 켜고 iCloud를 사용할 수 있는 경우, Formly는 환경설정, 운동 계획, 운동 기록, 미디어, 썸네일 및 미디어 메모를 개인 CloudKit 데이터베이스에 백업하여 기기 간 동기화하거나 앱 재설치 후 복원할 수 있습니다.</p>
       <p>이 개인 데이터베이스는 사용자의 Apple ID와 연결되며 개발자 포털에서 볼 수 없고 개발자가 운영하는 서버로 복사되지 않습니다. 동기화와 복원은 iCloud 계정, 네트워크 연결, 저장 공간 및 Apple 서비스 상태에 따라 달라질 수 있습니다.</p>
+      <p>수동 입력 또는 Apple 건강에서 읽은 데이터인지와 관계없이, 일곱 가지 신체 측정은 모두 Formly의 iCloud 백업과 일반 복원에서 제외됩니다. Formly에만 저장된 신체 측정은 앱 삭제 후 손실될 수 있습니다. 이전에 동기화를 허용했고 데이터가 Apple 건강에 남아 있다면 체중, 체지방률, 허리둘레를 다시 가져올 수 있습니다. Apple 건강 자체의 동기화 및 복원은 Apple 설정에 따라 달라지며, Formly는 로컬 신체 측정의 복구를 보장하지 않습니다.</p>
 
       <h3>6. App Store 구매, 평가 및 업데이트 확인</h3>
       <p>Formly Pro 구매는 Apple App Store와 StoreKit에서 처리합니다. Formly는 기기에서 StoreKit을 통해 이용 권한 상태를 확인하며, 결제 정보를 받거나 저장하지 않습니다. 결제, 환불, 갱신 및 해지는 Apple이 처리합니다.</p>
@@ -513,7 +521,8 @@
       <p>Formly는 운동 기록, 신체 측정 또는 미디어를 판매·대여하거나 광고 목적으로 제공하지 않으며, 앱 추적 투명성 권한을 요청하지 않습니다. Apple은 자체 약관과 개인정보 처리방침에 따라 App Store, StoreKit, iCloud, Apple ID, 사진, 알림 및 기기 서비스 관련 데이터를 처리할 수 있습니다.</p>
 
       <h3>10. 보관, 삭제 및 사용자 제어</h3>
-      <p>로컬 데이터는 사용자가 삭제하거나 Formly를 제거할 때까지 기기에 남습니다. 앱에서 개별 미디어, 운동 기록, 신체 측정 및 운동 계획을 삭제할 수 있으며, 운동 기록을 삭제하면 연결된 Formly 미디어도 삭제됩니다. iCloud 백업이 켜져 있으면 Formly가 개인 iCloud에도 삭제 요청을 반영하며, 완료하려면 네트워크 연결이 필요할 수 있습니다. Formly는 다른 앱이 생성한 HealthKit 샘플을 삭제하지 않습니다.</p>
+      <p>로컬 기록은 직접 삭제하거나 Formly를 제거할 때까지 보관됩니다. 앱에서 개별 미디어, 운동 기록, 신체 측정 및 계획을 삭제할 수 있으며, 운동 기록을 삭제하면 연결된 Formly 미디어도 삭제됩니다. iCloud 백업이 켜져 있으면 제5항의 백업 범위에 포함된 데이터에 대해서만 클라우드 삭제가 제출되며, 동기화에는 네트워크 연결이 필요할 수 있습니다. 신체 측정 삭제는 Formly의 iCloud 백업으로 전송되지 않습니다. Formly는 다른 앱이 만든 HealthKit 샘플을 삭제하지 않습니다.</p>
+
       <p>Formly를 제거하면 기기의 앱 데이터는 삭제되지만 기존 개인 iCloud 백업은 남을 수 있습니다. iCloud 백업을 끄면 새로운 Formly 백업 활동은 중단되지만 이미 저장된 데이터가 자동으로 지워지지는 않을 수 있습니다. 시스템 설정에서 앱 권한, iCloud, Apple ID 및 앱 데이터를 관리할 수 있습니다. Formly는 개발자 운동 서버를 운영하지 않으므로 삭제를 요청할 서버 계정은 없습니다.</p>
 
       <h3>11. 접근하지 않는 데이터</h3>
@@ -543,7 +552,7 @@
       <div class="notice">Principe de base : Formly ne demande pas de compte, n’exploite pas de serveur développeur pour vos données ou médias d’entraînement et n’utilise aucun SDK publicitaire, de suivi ou d’analyse tiers.</div>
 
       <h3>1. Traitement des informations par Formly</h3>
-      <p>Formly ne collecte pas vos séances, mesures corporelles ou médias via un serveur exploité par le développeur. Les données traitées uniquement sur votre appareil ne sont pas collectées par le développeur. Elles sont enregistrées localement par défaut et peuvent être sauvegardées dans votre iCloud privé uniquement si vous activez la sauvegarde iCloud. Le formulaire facultatif et les services Apple décrits ci-dessous constituent des exceptions limitées, soumises à leurs propres règles de confidentialité.</p>
+      <p>Formly ne collecte pas vos séances, mesures corporelles ou médias via un serveur exploité par le développeur. Ces données sont enregistrées et traitées sur votre appareil par défaut. Si vous activez la sauvegarde iCloud de Formly, seuls les préférences d’entraînement, plans, séances et médias décrits à la section 5 peuvent être sauvegardés dans votre iCloud privé. Les mesures corporelles sont exclues de cette sauvegarde et de la restauration habituelle. La synchronisation facultative avec Santé, les commentaires et les autres services Apple sont décrits séparément ci-dessous.</p>
 
       <h3>2. Données enregistrées localement</h3>
       <ul>
@@ -554,6 +563,7 @@
         <li>Préférences de bibliothèque et de langue, progression et résumés locaux pour les widgets, les raccourcis d’app, l’écran verrouillé et Dynamic Island.</li>
       </ul>
       <p>Formly peut redimensionner, compresser ou créer des vignettes de vos médias sur l’appareil. L’importation ne modifie pas l’original dans la photothèque système.</p>
+      <p>Formly calcule la progression des médailles à partir des séances, mesures corporelles et droits d’achat disponibles localement. Les images haute résolution des médailles peuvent être téléchargées via les services de distribution de ressources d’Apple et mises en cache sur votre appareil. Formly ne joint ni séances, ni mesures corporelles, ni médias d’entraînement à ces demandes de téléchargement. Effacer les images téléchargées ne supprime pas vos enregistrements d’entraînement ou vos mesures.</p>
 
       <h3>3. Médias d’entraînement et autorisations</h3>
       <p>Formly demande une autorisation uniquement lorsque vous utilisez la fonction concernée :</p>
@@ -566,13 +576,14 @@
       <p>Vous pouvez refuser ou révoquer ces autorisations dans les réglages système ; seule la fonction correspondante sera indisponible.</p>
 
       <h3>4. Mesures corporelles et Apple Santé</h3>
-      <p>Vous pouvez saisir vos mesures manuellement. La synchronisation Apple Santé est facultative et reste désactivée tant que vous n’activez pas son interrupteur et ne répondez pas à la demande d’autorisation d’Apple. Selon les autorisations accordées, Formly peut lire et écrire uniquement le poids, le taux de masse grasse et le tour de taille. Les tours de poitrine, hanches, bras et cuisse restent propres à Formly.</p>
+      <p>Vous pouvez saisir vos mesures manuellement sans autoriser l’accès à Santé. La connexion à Santé est facultative : Formly demande l’autorisation système lorsque vous choisissez de continuer depuis l’écran d’explication. Vous pouvez sélectionner séparément les accès en lecture et en écriture pour le poids, le taux de masse grasse et le tour de taille. Formly ne synchronise pas les tours de poitrine, hanches, bras ou cuisse avec Santé. L’interrupteur « Synchronisation automatique » contrôle uniquement votre préférence de synchronisation ; son activation ne signifie pas que toutes les autorisations sont accordées ni que les données ont été synchronisées.</p>
       <p>Les données lues dans HealthKit servent uniquement à afficher et synchroniser l’historique des mesures dans Formly. Les mesures créées ou modifiées dans Formly peuvent être écrites dans HealthKit, et les échantillons HealthKit créés par Formly peuvent être mis à jour ou supprimés avec l’enregistrement lié. Formly n’utilise pas ces données pour la publicité, ne les envoie pas à Tally et ne les ajoute pas aux cartes de partage.</p>
-      <p>Désactiver l’interrupteur arrête les futures lectures et écritures de Formly, sans révoquer les autorisations ni supprimer les données déjà présentes dans Formly, HealthKit ou iCloud. Gérez les autorisations et données de santé dans l’app Santé ou les réglages système.</p>
+      <p>Désactiver l’interrupteur arrête les futures lectures et écritures de Formly, sans révoquer les autorisations ni supprimer les données déjà présentes dans Formly ou HealthKit. Gérez les autorisations et données de santé dans l’app Santé ou les réglages système.</p>
 
       <h3>5. Sauvegarde iCloud privée</h3>
-      <p>La sauvegarde iCloud est facultative et n’est pas activée sans votre choix. Lorsqu’elle est activée, Formly peut sauvegarder préférences, plans, séances, mesures corporelles, médias, vignettes et notes dans votre base CloudKit privée pour les synchroniser ou les restaurer après une réinstallation ou un changement d’appareil.</p>
+      <p>La sauvegarde iCloud est facultative et n’est pas activée sans votre choix. Lorsqu’elle est activée, Formly peut sauvegarder préférences, plans, séances, médias, vignettes et notes dans votre base CloudKit privée pour les synchroniser ou les restaurer après une réinstallation ou un changement d’appareil.</p>
       <p>Cette base privée est associée à votre identifiant Apple, n’est pas visible dans le portail du développeur et n’est pas copiée vers un serveur exploité par le développeur. La synchronisation dépend de votre compte iCloud, du réseau, du stockage et des services Apple.</p>
+      <p>Les sept types de mesures corporelles, saisis manuellement ou lus dans Santé, sont exclus de la sauvegarde iCloud et de la restauration habituelle de Formly. Les mesures présentes uniquement dans Formly peuvent être perdues après désinstallation. Le poids, la masse grasse et le tour de taille peuvent être récupérés depuis Santé si vous aviez autorisé la synchronisation et si les données y sont encore disponibles. La synchronisation et la restauration propres à Santé dépendent de vos réglages Apple ; Formly ne garantit pas la récupération des mesures locales.</p>
 
       <h3>6. Achats App Store, avis et vérification des mises à jour</h3>
       <p>Les achats Formly Pro sont traités par l’App Store et StoreKit. Formly consulte l’état des droits sur l’appareil. Nous ne recevons ni ne stockons vos informations de paiement ; Apple gère paiements, remboursements, renouvellements et annulations.</p>
@@ -592,7 +603,8 @@
       <p>Nous ne vendons ni ne louons vos données ou médias et ne les divulguons pas à des fins publicitaires. Formly ne demande pas l’autorisation App Tracking Transparency. Apple peut traiter les données liées à l’App Store, StoreKit, iCloud, l’identifiant Apple, Photos, aux notifications et services de l’appareil selon ses propres règles.</p>
 
       <h3>10. Conservation, suppression et contrôle</h3>
-      <p>Les données locales restent sur l’appareil jusqu’à leur suppression ou la désinstallation. Vous pouvez supprimer un média, une séance, une mesure corporelle ou un plan dans l’app ; supprimer une séance supprime aussi ses médias Formly associés. Si la sauvegarde iCloud est activée, Formly transmet également ces suppressions à votre iCloud privé, ce qui peut nécessiter une connexion réseau. Formly ne supprime pas les échantillons HealthKit créés par d’autres apps.</p>
+      <p>Les enregistrements locaux sont conservés jusqu’à leur suppression ou la désinstallation de Formly. Vous pouvez supprimer médias, séances, mesures corporelles et plans dans l’app ; supprimer une séance supprime aussi ses médias Formly associés. Si la sauvegarde iCloud est activée, Formly soumet les suppressions correspondantes uniquement pour les données comprises dans le périmètre de la section 5 ; la synchronisation peut nécessiter une connexion réseau. Les suppressions de mesures corporelles ne sont pas transmises à la sauvegarde iCloud de Formly. Formly ne supprime pas les échantillons HealthKit créés par d’autres apps.</p>
+
       <p>La désinstallation supprime les données locales, mais pas nécessairement une sauvegarde iCloud existante. Désactiver la sauvegarde arrête les nouvelles opérations, sans forcément effacer les données déjà présentes. Vous pouvez gérer autorisations, iCloud, identifiant Apple et données des apps dans les réglages système. Formly n’ayant aucun serveur d’entraînement, il n’existe aucun compte Formly côté serveur à supprimer.</p>
 
       <h3>11. Données auxquelles nous n’accédons pas</h3>
@@ -622,7 +634,7 @@
       <div class="notice">Principio básico: Formly no requiere una cuenta, no opera un servidor del desarrollador para tus datos o contenido multimedia de entrenamiento y no usa SDK de publicidad, seguimiento ni analítica de terceros.</div>
 
       <h3>1. Cómo trata Formly la información</h3>
-      <p>Formly no recopila tus entrenamientos, medidas corporales ni archivos multimedia mediante un servidor del desarrollador. Los datos procesados solo en tu dispositivo no son recopilados por el desarrollador. Se guardan localmente de forma predeterminada y solo pueden respaldarse en tu iCloud privado si activas el respaldo. El formulario opcional y los servicios de Apple descritos a continuación son excepciones limitadas sujetas a sus propias normas de privacidad.</p>
+      <p>Formly no recopila tus entrenamientos, medidas corporales ni archivos multimedia mediante un servidor del desarrollador. Estos datos se guardan y procesan en tu dispositivo de forma predeterminada. Si activas la copia de iCloud de Formly, solo las preferencias de entrenamiento, planes, registros y archivos descritos en la sección 5 pueden respaldarse en tu iCloud privado. Las medidas corporales quedan excluidas de esa copia y de la restauración habitual. La sincronización opcional con Salud, los comentarios y otros servicios de Apple se explican por separado a continuación.</p>
 
       <h3>2. Datos guardados localmente</h3>
       <ul>
@@ -633,6 +645,7 @@
         <li>Preferencias de biblioteca e idioma, progreso y resúmenes locales para widgets, Atajos de la app, pantalla bloqueada y Dynamic Island.</li>
       </ul>
       <p>Formly puede redimensionar, comprimir o crear miniaturas del contenido multimedia en el dispositivo. La importación no modifica el original de la fototeca del sistema.</p>
+      <p>Formly calcula el progreso de las medallas a partir de los entrenamientos, medidas corporales y derechos de compra disponibles localmente. Las imágenes de alta resolución de las medallas pueden descargarse mediante los servicios de distribución de recursos de Apple y guardarse en la caché del dispositivo. Formly no adjunta registros de entrenamiento, medidas corporales ni archivos de entrenamiento a esas solicitudes de descarga. Borrar las imágenes descargadas no elimina tus registros de entrenamiento ni tus medidas.</p>
 
       <h3>3. Contenido multimedia y permisos</h3>
       <p>Formly solicita acceso solo cuando usas la función relacionada:</p>
@@ -645,13 +658,14 @@
       <p>Puedes denegar o revocar estos permisos en los ajustes del sistema; solo dejará de estar disponible la función relacionada.</p>
 
       <h3>4. Medidas corporales y Apple Salud</h3>
-      <p>Puedes registrar las medidas manualmente. La sincronización con Apple Salud es opcional y permanece desactivada hasta que enciendes su interruptor y respondes a la solicitud de permisos de Apple. Según los permisos concedidos, Formly solo puede leer y escribir peso, porcentaje de grasa corporal y contorno de cintura. Pecho, caderas, brazo y muslo permanecen como datos exclusivos de Formly.</p>
+      <p>Puedes registrar tus medidas manualmente sin conceder acceso a Salud. La conexión con Salud es opcional: Formly solicita la autorización del sistema cuando eliges continuar desde la pantalla de explicación. Puedes elegir por separado los permisos de lectura y escritura para peso, porcentaje de grasa corporal y cintura. Formly no sincroniza pecho, caderas, brazo ni muslo con Salud. El interruptor « Sincronización automática » solo controla tu preferencia de sincronización; que esté activado no significa que hayas concedido todos los permisos ni que los datos se hayan sincronizado correctamente.</p>
       <p>Los datos leídos de HealthKit solo se usan para mostrar y sincronizar tu historial de medidas en Formly. Las medidas creadas o modificadas en Formly pueden escribirse en HealthKit, y las muestras creadas por Formly pueden actualizarse o eliminarse cuando cambias el registro vinculado. Formly no usa datos de HealthKit para publicidad, no los envía a Tally ni los incluye en tarjetas para compartir.</p>
-      <p>Apagar el interruptor detiene futuras lecturas y escrituras de Formly, pero no revoca permisos ni elimina datos ya guardados en Formly, HealthKit o iCloud. Puedes gestionar permisos y datos de salud en la app Salud o en los ajustes del sistema.</p>
+      <p>Apagar el interruptor detiene futuras lecturas y escrituras de Formly, pero no revoca permisos ni elimina datos ya guardados en Formly o HealthKit. Puedes gestionar permisos y datos de salud en la app Salud o en los ajustes del sistema.</p>
 
       <h3>5. Respaldo privado en iCloud</h3>
-      <p>El respaldo en iCloud es opcional y no se activa sin tu elección. Cuando está activo, Formly puede respaldar preferencias, planes, entrenamientos, medidas corporales, archivos multimedia, miniaturas y notas en tu base privada de CloudKit para sincronizarlos o restaurarlos tras reinstalar la app o cambiar de dispositivo.</p>
+      <p>El respaldo en iCloud es opcional y no se activa sin tu elección. Cuando está activo, Formly puede respaldar preferencias, planes, entrenamientos, archivos multimedia, miniaturas y notas en tu base privada de CloudKit para sincronizarlos o restaurarlos tras reinstalar la app o cambiar de dispositivo.</p>
       <p>La base privada está asociada a tu Apple ID, no es visible en el portal del desarrollador y no se copia a un servidor operado por este. La sincronización depende de tu cuenta de iCloud, conexión, almacenamiento y los servicios de Apple.</p>
+      <p>Los siete tipos de medidas corporales, introducidos manualmente o leídos de Salud, quedan excluidos de la copia de iCloud y de la restauración habitual de Formly. Las medidas guardadas solo en Formly pueden perderse al desinstalar la app. El peso, la grasa corporal y la cintura pueden recuperarse desde Salud si habías permitido la sincronización y los datos siguen disponibles allí. La sincronización y restauración propias de Salud dependen de tus ajustes de Apple; Formly no garantiza la recuperación de las medidas locales.</p>
 
       <h3>6. Compras en App Store, valoraciones y actualizaciones</h3>
       <p>Las compras de Formly Pro son procesadas por App Store y StoreKit. Formly consulta en el dispositivo el estado de tus derechos. No recibimos ni guardamos credenciales de pago; Apple gestiona pagos, reembolsos, renovaciones y cancelaciones.</p>
@@ -671,7 +685,8 @@
       <p>No vendemos ni alquilamos tus datos o contenido multimedia ni los divulgamos con fines publicitarios. Formly no solicita permiso de Transparencia de Seguimiento de Apps. Apple puede tratar datos relacionados con App Store, StoreKit, iCloud, Apple ID, Fotos, notificaciones y servicios del dispositivo conforme a sus normas.</p>
 
       <h3>10. Conservación, eliminación y controles</h3>
-      <p>Los datos locales permanecen hasta que los eliminas o desinstalas Formly. Puedes eliminar archivos, entrenamientos, medidas corporales y planes en la app; al eliminar un entrenamiento también se eliminan sus archivos de Formly asociados. Si el respaldo está activo, Formly también envía esas eliminaciones a tu iCloud privado; puede ser necesaria una conexión de red. Formly no elimina muestras de HealthKit creadas por otras apps.</p>
+      <p>Los registros locales se conservan hasta que los borras o desinstalas Formly. Puedes eliminar archivos multimedia, entrenamientos, medidas corporales y planes en la app; al borrar un entrenamiento también se elimina el contenido de Formly asociado. Si la copia de iCloud está activada, Formly envía las eliminaciones correspondientes solo para los datos incluidos en el alcance de la sección 5; la sincronización puede requerir conexión a la red. Las eliminaciones de medidas corporales no se envían a la copia de iCloud de Formly. Formly no elimina muestras de HealthKit creadas por otras apps.</p>
+
       <p>Desinstalar Formly elimina los datos locales, pero no necesariamente un respaldo existente en iCloud. Desactivar el respaldo detiene nuevas operaciones, pero puede no borrar datos ya almacenados. Puedes gestionar permisos, iCloud, Apple ID y datos de apps en los ajustes del sistema. Como Formly no tiene un servidor de entrenamiento, no existe una cuenta Formly del servidor que debamos eliminar.</p>
 
       <h3>11. Datos a los que no accedemos</h3>
